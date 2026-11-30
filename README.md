@@ -38,6 +38,7 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 
 ## Videos
 
+- 2026-11-27 · Short: [floorplan: 6,504 GitHub stars in 28 days](https://youtube.com/shorts/ZgMFsQcs7KM)
 - 2026-11-26 · Short: [PiBot: 362 GitHub stars in 1 days](https://youtube.com/shorts/HDvGhaePARU)
 - 2026-11-25 · Short: [fast-anything: 1,736 GitHub stars in 1 days](https://youtube.com/shorts/Y_iuEgRlkGc)
 - 2026-11-24 · Short: [neonclipping: 2,078 GitHub stars in 3 days](https://youtube.com/shorts/Fnbeu0UaYns)
@@ -67,7 +68,6 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 - 2026-11-12 · Short: [Google: Gemini Omni 1.1 Flash: $1.5 per million input tokens](https://youtube.com/shorts/tO9nkB5Wdmc)
 - 2026-11-11 · Short: [pip downloads +29% in a week](https://youtube.com/shorts/ErQfUWcZ6OI)
 - 2026-11-10 · Short: [uv downloads +35% in a week](https://youtube.com/shorts/D4e8eMz40Y4)
-- 2026-11-10 · Short: [Google: Gemini Omni 1.2 Flash: $1.5 per million input tokens](https://youtube.com/shorts/SS8rGI3K4KM)
 
 ## Files
 
