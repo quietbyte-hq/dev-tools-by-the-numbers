@@ -1,5 +1,51 @@
 [
  {
+  "key": "actor:remote-us-only:2026-12",
+  "month": "2026-12",
+  "finding": "'Remote' jobs, 692 checked: 254 are US-only",
+  "tool": "https://apify.com/quietbyte/remote-jobs-by-country",
+  "source": "692 remote jobs from Himalayas, Jobicy, Remote OK and We Work Remotely, collected 2026-12-03",
+  "facts": {
+   "jobs": 692,
+   "us_only": 254,
+   "wider": 435,
+   "unclear": 3,
+   "headline": 37,
+   "pct": [
+    37,
+    63,
+    0
+   ],
+   "day": "2026-12-03",
+   "month": "2026-12",
+   "prev": 35
+  }
+ },
+ {
+  "key": "actor:reed-uk-visa:2026-12",
+  "month": "2026-12",
+  "finding": "'Visa sponsorship' in a UK job ad: 98 of 100 say no",
+  "tool": "https://apify.com/quietbyte/reed-jobs-uk-visa",
+  "source": "100 direct-employer ads on Reed and the UK sponsor register, 2026-12-03",
+  "facts": {
+   "ads": 100,
+   "employers": 19,
+   "refuse": 98,
+   "offer": 0,
+   "mixed": 2,
+   "silent": 0,
+   "licensed": 76,
+   "headline": 98,
+   "pct": [
+    98,
+    76
+   ],
+   "day": "2026-12-03",
+   "month": "2026-12",
+   "prev": 97
+  }
+ },
+ {
   "key": "actor:workday-h1b:2026-11",
   "month": "2026-11",
   "finding": "Big H-1B sponsors, 568 job ads: 77% say nothing about visas",

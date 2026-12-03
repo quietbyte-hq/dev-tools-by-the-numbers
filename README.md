@@ -28,6 +28,8 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 
 | Month | Finding | Tool |
 |---|---|---|
+| 2026-12 | 'Remote' jobs, 692 checked: 254 are US-only | [remote-jobs-by-country](https://apify.com/quietbyte/remote-jobs-by-country) |
+| 2026-12 | 'Visa sponsorship' in a UK job ad: 98 of 100 say no | [reed-jobs-uk-visa](https://apify.com/quietbyte/reed-jobs-uk-visa) |
 | 2026-11 | Big H-1B sponsors, 568 job ads: 77% say nothing about visas | [workday-jobs-visa](https://apify.com/quietbyte/workday-jobs-visa) |
 | 2026-11 | 'Remote' jobs, 686 checked: 241 are US-only | [remote-jobs-by-country](https://apify.com/quietbyte/remote-jobs-by-country) |
 | 2026-11 | 97 of 100 UK job ads that mention visa sponsorship refuse it | [reed-jobs-uk-visa](https://apify.com/quietbyte/reed-jobs-uk-visa) |
@@ -38,6 +40,10 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 
 ## Videos
 
+- 2026-12-02 · Short: [100x-engineer-skill: 2,303 GitHub stars in 6 days](https://youtube.com/shorts/d66x5xXVP_s)
+- 2026-12-01 · Short: [Captae: 1,170 GitHub stars in 3 days](https://youtube.com/shorts/T930WzQQ3S0)
+- 2026-12-01 · Short: [opengame: 3,532 GitHub stars in 4 days](https://youtube.com/shorts/v3ycgz4u8nA)
+- 2026-11-30 · Short: [f-ck_data_brokers: 1,934 GitHub stars in 3 days](https://youtube.com/shorts/HI-zV9-QwhI)
 - 2026-11-27 · Short: [floorplan: 6,504 GitHub stars in 28 days](https://youtube.com/shorts/ZgMFsQcs7KM)
 - 2026-11-26 · Short: [PiBot: 362 GitHub stars in 1 days](https://youtube.com/shorts/HDvGhaePARU)
 - 2026-11-25 · Short: [fast-anything: 1,736 GitHub stars in 1 days](https://youtube.com/shorts/Y_iuEgRlkGc)
@@ -64,10 +70,6 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 - 2026-11-13 · Short: [Scrapling downloads +47% in a week](https://youtube.com/shorts/PGBvLy8Q2hc)
 - 2026-11-13 · Short: [Anthropic: Claude Fable 5.2: $8 per million input tokens](https://youtube.com/shorts/MetcSoiDLw4)
 - 2026-11-13 · Short: [#3 trending on Hugging Face: moonshotai/Kimi-K3.1-Pro](https://youtube.com/shorts/V0NXxyshQMU)
-- 2026-11-12 · Short: [#5 trending on Hugging Face: Lightricks/LTX-2.5](https://youtube.com/shorts/EOMDAb4b2o4)
-- 2026-11-12 · Short: [Google: Gemini Omni 1.1 Flash: $1.5 per million input tokens](https://youtube.com/shorts/tO9nkB5Wdmc)
-- 2026-11-11 · Short: [pip downloads +29% in a week](https://youtube.com/shorts/ErQfUWcZ6OI)
-- 2026-11-10 · Short: [uv downloads +35% in a week](https://youtube.com/shorts/D4e8eMz40Y4)
 
 ## Files
 
