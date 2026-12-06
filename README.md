@@ -40,6 +40,8 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 
 ## Videos
 
+- 2026-12-04 · Short: [forma: 2,219 GitHub stars in 1 days](https://youtube.com/shorts/-5mwChxQRQo)
+- 2026-12-04 · Short: [linger: 5,929 GitHub stars in 23 days](https://youtube.com/shorts/XTEiOYl-fSs)
 - 2026-12-02 · Short: [100x-engineer-skill: 2,303 GitHub stars in 6 days](https://youtube.com/shorts/d66x5xXVP_s)
 - 2026-12-01 · Short: [Captae: 1,170 GitHub stars in 3 days](https://youtube.com/shorts/T930WzQQ3S0)
 - 2026-12-01 · Short: [opengame: 3,532 GitHub stars in 4 days](https://youtube.com/shorts/v3ycgz4u8nA)
@@ -68,8 +70,6 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 - 2026-11-15 · Short: [Big H-1B sponsors, 568 job ads: 77% say nothing about visas](https://youtube.com/shorts/WU3ZGrFPtVg)
 - 2026-11-14 · Short: [Meta: Muse Ember: $0.1 per million input tokens](https://youtube.com/shorts/PPzhiNntV6g)
 - 2026-11-13 · Short: [Scrapling downloads +47% in a week](https://youtube.com/shorts/PGBvLy8Q2hc)
-- 2026-11-13 · Short: [Anthropic: Claude Fable 5.2: $8 per million input tokens](https://youtube.com/shorts/MetcSoiDLw4)
-- 2026-11-13 · Short: [#3 trending on Hugging Face: moonshotai/Kimi-K3.1-Pro](https://youtube.com/shorts/V0NXxyshQMU)
 
 ## Files
 
