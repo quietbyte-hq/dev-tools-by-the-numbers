@@ -1607,49 +1607,49 @@ day,repo,tool,stars,forks,open_issues
 2026-12-06,traefik/traefik,Traefik,65999,6345,1050
 2026-12-06,unclecode/crawl4ai,Crawl4AI,88557,9251,394
 2026-12-06,vllm-project/vllm,vLLM,98296,25781,11908
-2026-12-08,BerriAI/litellm,LiteLLM,64703,13889,6055
-2026-12-08,BurntSushi/ripgrep,ripgrep,70924,3431,93
-2026-12-08,D4Vinci/Scrapling,Scrapling,108464,11429,19
-2026-12-08,ajeetdsouza/zoxide,zoxide,41092,1053,168
-2026-12-08,anthropics/anthropic-sdk-python,Anthropic SDK,4149,940,288
-2026-12-08,apify/crawlee-python,Crawlee,9717,848,101
-2026-12-08,astral-sh/ruff,Ruff,51950,2826,2349
-2026-12-08,astral-sh/uv,uv,93147,3983,3143
-2026-12-08,atuinsh/atuin,Atuin,32949,1086,368
-2026-12-08,caddyserver/caddy,Caddy,80091,5415,363
-2026-12-08,coollabsio/coolify,Coolify,68033,6257,56
-2026-12-08,crewAIInc/crewAI,CrewAI,61620,9426,1501
-2026-12-08,encode/httpx,HTTPX,16053,1984,187
-2026-12-08,firecrawl/firecrawl,Firecrawl,218082,11555,916
-2026-12-08,ggml-org/llama.cpp,llama.cpp,138103,26814,2923
-2026-12-08,home-assistant/core,Home Assistant,92784,39506,4025
-2026-12-08,immich-app/immich,Immich,121077,7801,653
-2026-12-08,jellyfin/jellyfin,Jellyfin,60258,5976,1011
-2026-12-08,jesseduffield/lazygit,lazygit,84397,3256,1056
-2026-12-08,junegunn/fzf,fzf,84965,3441,342
-2026-12-08,langchain-ai/langchain,LangChain,150503,25246,818
-2026-12-08,louislam/uptime-kuma,Uptime Kuma,95336,8925,882
+2026-12-08,BerriAI/litellm,LiteLLM,64724,13893,6065
+2026-12-08,BurntSushi/ripgrep,ripgrep,70931,3428,93
+2026-12-08,D4Vinci/Scrapling,Scrapling,108486,11429,19
+2026-12-08,ajeetdsouza/zoxide,zoxide,41100,1054,168
+2026-12-08,anthropics/anthropic-sdk-python,Anthropic SDK,4149,940,289
+2026-12-08,apify/crawlee-python,Crawlee,9718,848,101
+2026-12-08,astral-sh/ruff,Ruff,51956,2826,2333
+2026-12-08,astral-sh/uv,uv,93155,3979,3143
+2026-12-08,atuinsh/atuin,Atuin,32952,1086,367
+2026-12-08,caddyserver/caddy,Caddy,80098,5414,363
+2026-12-08,coollabsio/coolify,Coolify,68039,6259,56
+2026-12-08,crewAIInc/crewAI,CrewAI,61628,9427,1490
+2026-12-08,encode/httpx,HTTPX,16059,1980,187
+2026-12-08,firecrawl/firecrawl,Firecrawl,218160,11555,916
+2026-12-08,ggml-org/llama.cpp,llama.cpp,138141,26829,2930
+2026-12-08,home-assistant/core,Home Assistant,92786,39506,4044
+2026-12-08,immich-app/immich,Immich,121087,7800,654
+2026-12-08,jellyfin/jellyfin,Jellyfin,60265,5975,1011
+2026-12-08,jesseduffield/lazygit,lazygit,84400,3257,1056
+2026-12-08,junegunn/fzf,fzf,84975,3441,342
+2026-12-08,langchain-ai/langchain,LangChain,150516,25247,818
+2026-12-08,louislam/uptime-kuma,Uptime Kuma,95339,8926,882
 2026-12-08,microsoft/autogen,AutoGen,61977,9456,1177
-2026-12-08,microsoft/playwright-python,Playwright,15167,1262,0
-2026-12-08,modelcontextprotocol/python-sdk,MCP Python SDK,25091,4221,475
-2026-12-08,modelcontextprotocol/servers,MCP reference servers,92641,12049,41
-2026-12-08,n8n-io/n8n,n8n,213435,61775,1355
-2026-12-08,nextcloud/server,Nextcloud,37757,5458,2919
-2026-12-08,ollama/ollama,Ollama,189545,19463,5002
-2026-12-08,openai/openai-python,OpenAI SDK,32321,5798,48
-2026-12-08,pandas-dev/pandas,pandas,50801,20815,1778
-2026-12-08,pdm-project/pdm,PDM,8809,548,46
-2026-12-08,pola-rs/polars,Polars,40794,3303,2960
-2026-12-08,portainer/portainer,Portainer,38977,2959,783
-2026-12-08,psf/black,Black,42263,3134,262
+2026-12-08,microsoft/playwright-python,Playwright,15168,1262,0
+2026-12-08,modelcontextprotocol/python-sdk,MCP Python SDK,25091,4222,477
+2026-12-08,modelcontextprotocol/servers,MCP reference servers,92643,12049,41
+2026-12-08,n8n-io/n8n,n8n,213459,61780,1343
+2026-12-08,nextcloud/server,Nextcloud,37757,5459,2919
+2026-12-08,ollama/ollama,Ollama,189568,19468,5008
+2026-12-08,openai/openai-python,OpenAI SDK,32322,5798,48
+2026-12-08,pandas-dev/pandas,pandas,50802,20815,1778
+2026-12-08,pdm-project/pdm,PDM,8811,548,46
+2026-12-08,pola-rs/polars,Polars,40796,3304,2966
+2026-12-08,portainer/portainer,Portainer,38978,2960,783
+2026-12-08,psf/black,Black,42263,3132,262
 2026-12-08,psf/requests,Requests,54893,10860,262
-2026-12-08,pydantic/pydantic-ai,Pydantic AI,21594,3411,2580
-2026-12-08,pypa/pip,pip,10344,3495,996
-2026-12-08,python-poetry/poetry,Poetry,34309,2766,673
-2026-12-08,run-llama/llama_index,LlamaIndex,53187,8754,1747
-2026-12-08,scrapy/scrapy,Scrapy,65824,12197,176
-2026-12-08,sharkdp/bat,bat,61885,2316,585
-2026-12-08,tailscale/tailscale,Tailscale,40514,3667,4835
-2026-12-08,traefik/traefik,Traefik,66044,6349,1055
-2026-12-08,unclecode/crawl4ai,Crawl4AI,88628,9256,399
-2026-12-08,vllm-project/vllm,vLLM,98445,25869,12080
+2026-12-08,pydantic/pydantic-ai,Pydantic AI,21600,3415,2585
+2026-12-08,pypa/pip,pip,10344,3496,997
+2026-12-08,python-poetry/poetry,Poetry,34309,2766,672
+2026-12-08,run-llama/llama_index,LlamaIndex,53188,8755,1750
+2026-12-08,scrapy/scrapy,Scrapy,65825,12197,176
+2026-12-08,sharkdp/bat,bat,61888,2317,585
+2026-12-08,tailscale/tailscale,Tailscale,40533,3666,4836
+2026-12-08,traefik/traefik,Traefik,66050,6349,1055
+2026-12-08,unclecode/crawl4ai,Crawl4AI,88634,9257,399
+2026-12-08,vllm-project/vllm,vLLM,98460,25875,12101
