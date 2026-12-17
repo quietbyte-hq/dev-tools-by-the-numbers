@@ -2,25 +2,25 @@
 
 Weekly adoption numbers for AI and developer tools, collected by Quietbyte (AI & dev tools by the numbers). Every number in our videos comes from these files.
 
-## PyPI downloads, week ending 2026-12-06
+## PyPI downloads, week ending 2026-12-13
 
 | Tool | Package | Downloads | vs previous week |
 |---|---|--:|--:|
-| Requests | `requests` | 355,232,693 | +8% |
-| HTTPX | `httpx` | 229,237,276 | +16% |
-| pandas | `pandas` | 181,028,752 | +10% |
-| pip | `pip` | 137,349,147 | +6% |
-| Ruff | `ruff` | 113,484,658 | +11% |
-| OpenAI SDK | `openai` | 101,268,841 | +14% |
-| MCP Python SDK | `mcp` | 95,771,915 | +18% |
-| Beautiful Soup | `beautifulsoup4` | 83,463,065 | +9% |
-| Hugging Face Hub | `huggingface-hub` | 78,516,407 | +11% |
-| Anthropic SDK | `anthropic` | 52,889,240 | +10% |
-| uv | `uv` | 47,967,980 | +11% |
-| LangChain | `langchain` | 38,351,995 | +4% |
-| Playwright | `playwright` | 35,509,195 | +7% |
-| LiteLLM | `litellm` | 30,402,770 | +12% |
-| Transformers | `transformers` | 29,089,913 | +11% |
+| Requests | `requests` | 351,720,952 | -1% |
+| HTTPX | `httpx` | 225,386,766 | -2% |
+| pandas | `pandas` | 182,324,222 | +1% |
+| pip | `pip` | 151,852,641 | +11% |
+| Ruff | `ruff` | 115,365,850 | +2% |
+| OpenAI SDK | `openai` | 98,334,421 | -3% |
+| MCP Python SDK | `mcp` | 96,447,359 | +1% |
+| Beautiful Soup | `beautifulsoup4` | 82,694,466 | -1% |
+| Hugging Face Hub | `huggingface-hub` | 77,103,312 | -2% |
+| Anthropic SDK | `anthropic` | 53,025,913 | +0% |
+| uv | `uv` | 47,517,272 | -1% |
+| LangChain | `langchain` | 42,959,532 | +12% |
+| Playwright | `playwright` | 35,580,389 | +0% |
+| LiteLLM | `litellm` | 31,067,312 | +2% |
+| Transformers | `transformers` | 27,141,349 | -7% |
 
 ## Findings from our scrapers
 
@@ -40,6 +40,9 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 
 ## Videos
 
+- 2026-12-10 · Short: [sculta: 13,098 GitHub stars in 6 days](https://youtube.com/shorts/MbbNrgUxaA0)
+- 2026-12-09 · Short: [FreeHand: 6,528 GitHub stars in 21 days](https://youtube.com/shorts/lh3QSIFkJfA)
+- 2026-12-09 · Short: [keystone: 1,126 GitHub stars in 5 days](https://youtube.com/shorts/F8giCpyo3Ow)
 - 2026-12-07 · Short: [blender-ai-mcp-addon: 1,281 GitHub stars in 2 days](https://youtube.com/shorts/-RGnXyHERdg)
 - 2026-12-04 · Short: [forma: 2,219 GitHub stars in 1 days](https://youtube.com/shorts/-5mwChxQRQo)
 - 2026-12-04 · Short: [linger: 5,929 GitHub stars in 23 days](https://youtube.com/shorts/XTEiOYl-fSs)
@@ -67,9 +70,6 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 - 2026-11-16 · Short: [#5 trending on Hugging Face: Qwen/Qwen3.8-27B](https://youtube.com/shorts/ZaP4sxbFQ4c)
 - 2026-11-16 · Short: [Nex AGI: Nex-N2.6: $0.12 per million input tokens](https://youtube.com/shorts/LxnZbbMSUnE)
 - 2026-11-15 · Short: [uv downloads +35% in a week](https://youtube.com/shorts/0TrE1SN0VnE)
-- 2026-11-15 · Video: [AI & dev tools by the numbers: 2026-W46](https://youtu.be/9-iosUqVxfM)
-- 2026-11-15 · Short: [Big H-1B sponsors, 568 job ads: 77% say nothing about visas](https://youtube.com/shorts/WU3ZGrFPtVg)
-- 2026-11-14 · Short: [Meta: Muse Ember: $0.1 per million input tokens](https://youtube.com/shorts/PPzhiNntV6g)
 
 ## Files
 
