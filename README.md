@@ -40,6 +40,10 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 
 ## Videos
 
+- 2026-12-20 · Short: [explainer-video: 2,877 GitHub stars in 11 days](https://youtube.com/shorts/Gu0xOF40jlg)
+- 2026-12-19 · Short: [tailremote: 9,254 GitHub stars in 15 days](https://youtube.com/shorts/mXXMGsNMOq4)
+- 2026-12-18 · Short: [simbox: 3,587 GitHub stars in 9 days](https://youtube.com/shorts/fLI2yJgbc-c)
+- 2026-12-18 · Short: [freefall: 21,053 GitHub stars in 2 days](https://youtube.com/shorts/MN-7zQybPNg)
 - 2026-12-10 · Short: [sculta: 13,098 GitHub stars in 6 days](https://youtube.com/shorts/MbbNrgUxaA0)
 - 2026-12-09 · Short: [FreeHand: 6,528 GitHub stars in 21 days](https://youtube.com/shorts/lh3QSIFkJfA)
 - 2026-12-09 · Short: [keystone: 1,126 GitHub stars in 5 days](https://youtube.com/shorts/F8giCpyo3Ow)
@@ -66,10 +70,6 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 - 2026-11-18 · Short: [Google: Gemini 4 Hydrogen: $1.5 per million input tokens](https://youtube.com/shorts/iIVwDJQdxvY)
 - 2026-11-17 · Short: [Baidu: ERNIE-Light-DT-1.0: $1.13 per million input tokens](https://youtube.com/shorts/y1_Asqujnk0)
 - 2026-11-17 · Short: [Puppeteer downloads +25% in a week](https://youtube.com/shorts/-UTtHUf89NM)
-- 2026-11-17 · Short: [Playwright downloads +32% in a week](https://youtube.com/shorts/YeMKz7c7-ec)
-- 2026-11-16 · Short: [#5 trending on Hugging Face: Qwen/Qwen3.8-27B](https://youtube.com/shorts/ZaP4sxbFQ4c)
-- 2026-11-16 · Short: [Nex AGI: Nex-N2.6: $0.12 per million input tokens](https://youtube.com/shorts/LxnZbbMSUnE)
-- 2026-11-15 · Short: [uv downloads +35% in a week](https://youtube.com/shorts/0TrE1SN0VnE)
 
 ## Files
 
