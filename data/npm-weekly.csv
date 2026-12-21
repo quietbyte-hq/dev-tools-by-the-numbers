@@ -1,11 +1,21 @@
 week_ending,package,tool,downloads
 2026-12-13,@anthropic-ai/claude-code,Claude Code,12169028
+2026-12-20,@anthropic-ai/claude-code,Claude Code,15227758
 2026-12-13,@anthropic-ai/sdk,Anthropic SDK,84451831
+2026-12-20,@anthropic-ai/sdk,Anthropic SDK,82783075
 2026-12-13,@google/gemini-cli,Gemini CLI,635029
+2026-12-20,@google/gemini-cli,Gemini CLI,620769
 2026-12-13,@modelcontextprotocol/sdk,MCP TypeScript SDK,101991600
+2026-12-20,@modelcontextprotocol/sdk,MCP TypeScript SDK,101476781
 2026-12-13,@openai/codex,Codex CLI,31190733
+2026-12-20,@openai/codex,Codex CLI,31084579
 2026-12-13,ai,Vercel AI SDK,50158134
+2026-12-20,ai,Vercel AI SDK,51851101
 2026-12-13,crawlee,Crawlee,211846
+2026-12-20,crawlee,Crawlee,210557
 2026-12-13,openai,OpenAI SDK,69367858
+2026-12-20,openai,OpenAI SDK,66852703
 2026-12-13,playwright,Playwright,198863579
+2026-12-20,playwright,Playwright,200605696
 2026-12-13,puppeteer,Puppeteer,16403077
+2026-12-20,puppeteer,Puppeteer,15946258
