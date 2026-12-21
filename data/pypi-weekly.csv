@@ -14,6 +14,7 @@ week_ending,package,tool,downloads
 2026-11-29,anthropic,Anthropic SDK,47939329
 2026-12-06,anthropic,Anthropic SDK,52889240
 2026-12-13,anthropic,Anthropic SDK,53025913
+2026-12-20,anthropic,Anthropic SDK,52847783
 2026-09-06,beautifulsoup4,Beautiful Soup,70805212
 2026-09-13,beautifulsoup4,Beautiful Soup,67711720
 2026-09-20,beautifulsoup4,Beautiful Soup,67468346
@@ -29,6 +30,7 @@ week_ending,package,tool,downloads
 2026-11-29,beautifulsoup4,Beautiful Soup,76663231
 2026-12-06,beautifulsoup4,Beautiful Soup,83463065
 2026-12-13,beautifulsoup4,Beautiful Soup,82694466
+2026-12-20,beautifulsoup4,Beautiful Soup,80783049
 2026-09-06,black,Black,25708503
 2026-09-13,black,Black,26137982
 2026-09-20,black,Black,26242635
@@ -44,6 +46,7 @@ week_ending,package,tool,downloads
 2026-11-29,black,Black,24444503
 2026-12-06,black,Black,25940117
 2026-12-13,black,Black,25692015
+2026-12-20,black,Black,26167162
 2026-09-06,crawl4ai,Crawl4AI,286403
 2026-09-13,crawl4ai,Crawl4AI,289575
 2026-09-20,crawl4ai,Crawl4AI,257521
@@ -59,6 +62,7 @@ week_ending,package,tool,downloads
 2026-11-29,crawl4ai,Crawl4AI,386353
 2026-12-06,crawl4ai,Crawl4AI,453189
 2026-12-13,crawl4ai,Crawl4AI,432094
+2026-12-20,crawl4ai,Crawl4AI,371187
 2026-09-06,crawlee,Crawlee,240533
 2026-09-13,crawlee,Crawlee,200550
 2026-09-20,crawlee,Crawlee,177543
@@ -74,6 +78,7 @@ week_ending,package,tool,downloads
 2026-11-29,crawlee,Crawlee,199711
 2026-12-06,crawlee,Crawlee,182587
 2026-12-13,crawlee,Crawlee,182062
+2026-12-20,crawlee,Crawlee,202694
 2026-09-06,crewai,CrewAI,566555
 2026-09-13,crewai,CrewAI,585356
 2026-09-20,crewai,CrewAI,549919
@@ -89,6 +94,7 @@ week_ending,package,tool,downloads
 2026-11-29,crewai,CrewAI,559802
 2026-12-06,crewai,CrewAI,588369
 2026-12-13,crewai,CrewAI,575310
+2026-12-20,crewai,CrewAI,601404
 2026-09-06,httpx,HTTPX,134512896
 2026-09-13,httpx,HTTPX,136301961
 2026-09-20,httpx,HTTPX,141518265
@@ -104,6 +110,7 @@ week_ending,package,tool,downloads
 2026-11-29,httpx,HTTPX,197464404
 2026-12-06,httpx,HTTPX,229237276
 2026-12-13,httpx,HTTPX,225386766
+2026-12-20,httpx,HTTPX,220966568
 2026-09-06,huggingface-hub,Hugging Face Hub,52081014
 2026-09-13,huggingface-hub,Hugging Face Hub,51952489
 2026-09-20,huggingface-hub,Hugging Face Hub,52381091
@@ -119,6 +126,7 @@ week_ending,package,tool,downloads
 2026-11-29,huggingface-hub,Hugging Face Hub,70766423
 2026-12-06,huggingface-hub,Hugging Face Hub,78516407
 2026-12-13,huggingface-hub,Hugging Face Hub,77103312
+2026-12-20,huggingface-hub,Hugging Face Hub,79077074
 2026-09-06,langchain,LangChain,38155101
 2026-09-13,langchain,LangChain,39682593
 2026-09-20,langchain,LangChain,39535241
@@ -134,6 +142,7 @@ week_ending,package,tool,downloads
 2026-11-29,langchain,LangChain,36831431
 2026-12-06,langchain,LangChain,38351995
 2026-12-13,langchain,LangChain,42959532
+2026-12-20,langchain,LangChain,43351088
 2026-09-06,litellm,LiteLLM,19205331
 2026-09-13,litellm,LiteLLM,19544325
 2026-09-20,litellm,LiteLLM,22406610
@@ -149,6 +158,7 @@ week_ending,package,tool,downloads
 2026-11-29,litellm,LiteLLM,27113031
 2026-12-06,litellm,LiteLLM,30402770
 2026-12-13,litellm,LiteLLM,31067312
+2026-12-20,litellm,LiteLLM,31430793
 2026-09-06,llama-index,LlamaIndex,788351
 2026-09-13,llama-index,LlamaIndex,708080
 2026-09-20,llama-index,LlamaIndex,697228
@@ -164,6 +174,7 @@ week_ending,package,tool,downloads
 2026-11-29,llama-index,LlamaIndex,388970
 2026-12-06,llama-index,LlamaIndex,398670
 2026-12-13,llama-index,LlamaIndex,364985
+2026-12-20,llama-index,LlamaIndex,378044
 2026-09-06,mcp,MCP Python SDK,47870020
 2026-09-13,mcp,MCP Python SDK,52216597
 2026-09-20,mcp,MCP Python SDK,54216448
@@ -179,6 +190,7 @@ week_ending,package,tool,downloads
 2026-11-29,mcp,MCP Python SDK,81435848
 2026-12-06,mcp,MCP Python SDK,95771915
 2026-12-13,mcp,MCP Python SDK,96447359
+2026-12-20,mcp,MCP Python SDK,97314797
 2026-09-06,ollama,Ollama,2772432
 2026-09-13,ollama,Ollama,2798547
 2026-09-20,ollama,Ollama,2862071
@@ -194,6 +206,7 @@ week_ending,package,tool,downloads
 2026-11-29,ollama,Ollama,2543851
 2026-12-06,ollama,Ollama,3025335
 2026-12-13,ollama,Ollama,3419092
+2026-12-20,ollama,Ollama,3145328
 2026-09-06,openai,OpenAI SDK,63257948
 2026-09-13,openai,OpenAI SDK,65486419
 2026-09-20,openai,OpenAI SDK,68213095
@@ -209,6 +222,7 @@ week_ending,package,tool,downloads
 2026-11-29,openai,OpenAI SDK,88949681
 2026-12-06,openai,OpenAI SDK,101268841
 2026-12-13,openai,OpenAI SDK,98334421
+2026-12-20,openai,OpenAI SDK,97003907
 2026-09-06,pandas,pandas,121064642
 2026-09-13,pandas,pandas,118846887
 2026-09-20,pandas,pandas,125209424
@@ -224,6 +238,7 @@ week_ending,package,tool,downloads
 2026-11-29,pandas,pandas,164880704
 2026-12-06,pandas,pandas,181028752
 2026-12-13,pandas,pandas,182324222
+2026-12-20,pandas,pandas,176782475
 2026-09-06,pdm,PDM,2113855
 2026-09-13,pdm,PDM,1485053
 2026-09-20,pdm,PDM,255916
@@ -239,6 +254,7 @@ week_ending,package,tool,downloads
 2026-11-29,pdm,PDM,437270
 2026-12-06,pdm,PDM,457951
 2026-12-13,pdm,PDM,479370
+2026-12-20,pdm,PDM,450338
 2026-09-06,pip,pip,94104584
 2026-09-13,pip,pip,93442116
 2026-09-20,pip,pip,94797189
@@ -254,6 +270,7 @@ week_ending,package,tool,downloads
 2026-11-29,pip,pip,129250246
 2026-12-06,pip,pip,137349147
 2026-12-13,pip,pip,151852641
+2026-12-20,pip,pip,157738324
 2026-09-06,playwright,Playwright,19607305
 2026-09-13,playwright,Playwright,21201540
 2026-09-20,playwright,Playwright,22148765
@@ -269,6 +286,7 @@ week_ending,package,tool,downloads
 2026-11-29,playwright,Playwright,33138409
 2026-12-06,playwright,Playwright,35509195
 2026-12-13,playwright,Playwright,35580389
+2026-12-20,playwright,Playwright,37325155
 2026-09-06,poetry,Poetry,9797117
 2026-09-13,poetry,Poetry,9328186
 2026-09-20,poetry,Poetry,9247955
@@ -284,6 +302,7 @@ week_ending,package,tool,downloads
 2026-11-29,poetry,Poetry,9427123
 2026-12-06,poetry,Poetry,10454385
 2026-12-13,poetry,Poetry,10625990
+2026-12-20,poetry,Poetry,10700251
 2026-09-06,polars,Polars,12493025
 2026-09-13,polars,Polars,11550383
 2026-09-20,polars,Polars,11629901
@@ -299,6 +318,7 @@ week_ending,package,tool,downloads
 2026-11-29,polars,Polars,19120444
 2026-12-06,polars,Polars,20170430
 2026-12-13,polars,Polars,20126620
+2026-12-20,polars,Polars,20553894
 2026-09-06,pydantic-ai,Pydantic AI,1228010
 2026-09-13,pydantic-ai,Pydantic AI,1221652
 2026-09-20,pydantic-ai,Pydantic AI,1195906
@@ -314,6 +334,7 @@ week_ending,package,tool,downloads
 2026-11-29,pydantic-ai,Pydantic AI,1509023
 2026-12-06,pydantic-ai,Pydantic AI,1564707
 2026-12-13,pydantic-ai,Pydantic AI,1555809
+2026-12-20,pydantic-ai,Pydantic AI,1551981
 2026-09-06,requests,Requests,268877908
 2026-09-13,requests,Requests,269233540
 2026-09-20,requests,Requests,275842919
@@ -329,6 +350,7 @@ week_ending,package,tool,downloads
 2026-11-29,requests,Requests,329655064
 2026-12-06,requests,Requests,355232693
 2026-12-13,requests,Requests,351720952
+2026-12-20,requests,Requests,350404892
 2026-09-06,ruff,Ruff,65683980
 2026-09-13,ruff,Ruff,66079710
 2026-09-20,ruff,Ruff,67684156
@@ -344,6 +366,7 @@ week_ending,package,tool,downloads
 2026-11-29,ruff,Ruff,101836648
 2026-12-06,ruff,Ruff,113484658
 2026-12-13,ruff,Ruff,115365850
+2026-12-20,ruff,Ruff,118537496
 2026-09-06,scrapling,Scrapling,167893
 2026-09-13,scrapling,Scrapling,223861
 2026-09-20,scrapling,Scrapling,211709
@@ -359,6 +382,7 @@ week_ending,package,tool,downloads
 2026-11-29,scrapling,Scrapling,298735
 2026-12-06,scrapling,Scrapling,360940
 2026-12-13,scrapling,Scrapling,433454
+2026-12-20,scrapling,Scrapling,410087
 2026-09-06,scrapy,Scrapy,919729
 2026-09-13,scrapy,Scrapy,1151377
 2026-09-20,scrapy,Scrapy,1056079
@@ -374,6 +398,7 @@ week_ending,package,tool,downloads
 2026-11-29,scrapy,Scrapy,521544
 2026-12-06,scrapy,Scrapy,618323
 2026-12-13,scrapy,Scrapy,568634
+2026-12-20,scrapy,Scrapy,507316
 2026-09-06,selenium,Selenium,6414618
 2026-09-13,selenium,Selenium,6187742
 2026-09-20,selenium,Selenium,6541282
@@ -389,6 +414,7 @@ week_ending,package,tool,downloads
 2026-11-29,selenium,Selenium,6115803
 2026-12-06,selenium,Selenium,6437367
 2026-12-13,selenium,Selenium,6172808
+2026-12-20,selenium,Selenium,6289229
 2026-09-06,transformers,Transformers,21648536
 2026-09-13,transformers,Transformers,20461829
 2026-09-20,transformers,Transformers,21629511
@@ -404,6 +430,7 @@ week_ending,package,tool,downloads
 2026-11-29,transformers,Transformers,26135678
 2026-12-06,transformers,Transformers,29089913
 2026-12-13,transformers,Transformers,27141349
+2026-12-20,transformers,Transformers,27694888
 2026-09-06,uv,uv,28008035
 2026-09-13,uv,uv,28374971
 2026-09-20,uv,uv,27772042
@@ -419,6 +446,7 @@ week_ending,package,tool,downloads
 2026-11-29,uv,uv,43145772
 2026-12-06,uv,uv,47967980
 2026-12-13,uv,uv,47517272
+2026-12-20,uv,uv,50888288
 2026-09-06,vllm,vLLM,526872
 2026-09-13,vllm,vLLM,423847
 2026-09-20,vllm,vLLM,408749
@@ -434,3 +462,4 @@ week_ending,package,tool,downloads
 2026-11-29,vllm,vLLM,743724
 2026-12-06,vllm,vLLM,663543
 2026-12-13,vllm,vLLM,746075
+2026-12-20,vllm,vLLM,654732

@@ -2,25 +2,25 @@
 
 Weekly adoption numbers for AI and developer tools, collected by Quietbyte (AI & dev tools by the numbers). Every number in our videos comes from these files.
 
-## PyPI downloads, week ending 2026-12-13
+## PyPI downloads, week ending 2026-12-20
 
 | Tool | Package | Downloads | vs previous week |
 |---|---|--:|--:|
-| Requests | `requests` | 351,720,952 | -1% |
-| HTTPX | `httpx` | 225,386,766 | -2% |
-| pandas | `pandas` | 182,324,222 | +1% |
-| pip | `pip` | 151,852,641 | +11% |
-| Ruff | `ruff` | 115,365,850 | +2% |
-| OpenAI SDK | `openai` | 98,334,421 | -3% |
-| MCP Python SDK | `mcp` | 96,447,359 | +1% |
-| Beautiful Soup | `beautifulsoup4` | 82,694,466 | -1% |
-| Hugging Face Hub | `huggingface-hub` | 77,103,312 | -2% |
-| Anthropic SDK | `anthropic` | 53,025,913 | +0% |
-| uv | `uv` | 47,517,272 | -1% |
-| LangChain | `langchain` | 42,959,532 | +12% |
-| Playwright | `playwright` | 35,580,389 | +0% |
-| LiteLLM | `litellm` | 31,067,312 | +2% |
-| Transformers | `transformers` | 27,141,349 | -7% |
+| Requests | `requests` | 350,404,892 | -0% |
+| HTTPX | `httpx` | 220,966,568 | -2% |
+| pandas | `pandas` | 176,782,475 | -3% |
+| pip | `pip` | 157,738,324 | +4% |
+| Ruff | `ruff` | 118,537,496 | +3% |
+| MCP Python SDK | `mcp` | 97,314,797 | +1% |
+| OpenAI SDK | `openai` | 97,003,907 | -1% |
+| Beautiful Soup | `beautifulsoup4` | 80,783,049 | -2% |
+| Hugging Face Hub | `huggingface-hub` | 79,077,074 | +3% |
+| Anthropic SDK | `anthropic` | 52,847,783 | -0% |
+| uv | `uv` | 50,888,288 | +7% |
+| LangChain | `langchain` | 43,351,088 | +1% |
+| Playwright | `playwright` | 37,325,155 | +5% |
+| LiteLLM | `litellm` | 31,430,793 | +1% |
+| Transformers | `transformers` | 27,694,888 | +2% |
 
 ## Findings from our scrapers
 
