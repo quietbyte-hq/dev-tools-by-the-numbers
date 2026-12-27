@@ -40,6 +40,10 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 
 ## Videos
 
+- 2026-12-23 · Short: [DeskDive: 4,506 GitHub stars in 6 days](https://youtube.com/shorts/vJ7RaiA4h1g)
+- 2026-12-22 · Short: [pretrain-index: 799 GitHub stars in 2 days](https://youtube.com/shorts/nCQPzaF9Xn0)
+- 2026-12-22 · Short: [bob: 2,365 GitHub stars in 3 days](https://youtube.com/shorts/zqfwE0E2D3k)
+- 2026-12-21 · Short: [blender-anything: 1,600 GitHub stars in 5 days](https://youtube.com/shorts/4_FAMJC5BKk)
 - 2026-12-20 · Short: [explainer-video: 2,877 GitHub stars in 11 days](https://youtube.com/shorts/Gu0xOF40jlg)
 - 2026-12-19 · Short: [tailremote: 9,254 GitHub stars in 15 days](https://youtube.com/shorts/mXXMGsNMOq4)
 - 2026-12-18 · Short: [simbox: 3,587 GitHub stars in 9 days](https://youtube.com/shorts/fLI2yJgbc-c)
@@ -66,10 +70,6 @@ Measured with our own Apify Actors on fixed samples, re-run monthly. Counts only
 - 2026-11-20 · Short: [rust-anything: 3,726 GitHub stars in 3 days](https://youtube.com/shorts/rpQHK2hC4Es)
 - 2026-11-20 · Short: [Thinking Machines: Inkling 2 Small: $0.3 per million input tokens](https://youtube.com/shorts/m7qQGs_glJM)
 - 2026-11-19 · Short: [Claude Code downloads +56% in a week](https://youtube.com/shorts/z-fz-oXGJKA)
-- 2026-11-19 · Short: [Google: Gemini 4 Carbon: $2 per million input tokens](https://youtube.com/shorts/KHhoqAiBij0)
-- 2026-11-18 · Short: [Google: Gemini 4 Hydrogen: $1.5 per million input tokens](https://youtube.com/shorts/iIVwDJQdxvY)
-- 2026-11-17 · Short: [Baidu: ERNIE-Light-DT-1.0: $1.13 per million input tokens](https://youtube.com/shorts/y1_Asqujnk0)
-- 2026-11-17 · Short: [Puppeteer downloads +25% in a week](https://youtube.com/shorts/-UTtHUf89NM)
 
 ## Files
 
